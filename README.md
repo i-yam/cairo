@@ -12,13 +12,6 @@ The website is hosted on GitHub Pages and accessible at: [cairo.thws.ai](https:/
 
 ## Research Areas
 
-- **Data Science**: Advanced data analysis and machine learning
-- **Health**: AI applications in medical imaging and healthcare
-- **Mobility**: Intelligent transportation systems
-- **Intelligent Robotics**: Advanced robotics with AI capabilities
-
-## Our Team
-
 Our interdisciplinary team consists of professors and researchers specializing in:
 
 - Semantic Data Processing
@@ -48,28 +41,3 @@ We actively collaborate with:
 Technical University of Applied Sciences
 Würzburg-Schweinfurt
 Website: [cairo.thws.de](https://cairo.thws.de)
-
-## Development
-
-This website is built with:
-- HTML5
-- CSS3
-- JavaScript
-- GitHub Pages
-
-### Local Development
-
-To run the website locally:
-1. Clone this repository
-2. Open `index.html` in your web browser
-
-Or use a local server:
-```bash
-python -m http.server 8000
-```
-
-Then visit `http://localhost:8000` in your browser.
-
-## License
-
-© 2024 CAIRO - Center for Artificial Intelligence, THWS. All rights reserved.
