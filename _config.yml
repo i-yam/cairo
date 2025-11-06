@@ -1,0 +1,22 @@
+# GitHub Pages Configuration for CAIRO
+title: CAIRO - Center for Artificial Intelligence
+description: Center for Artificial Intelligence and Robotics at Technical University of Applied Sciences Würzburg-Schweinfurt
+url: "https://cairo.thws.ai"
+baseurl: ""
+
+# Build settings
+markdown: kramdown
+theme: null
+
+# Exclude files from processing
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+
+# Include files
+include:
+  - _config.yml
+  - CNAME
